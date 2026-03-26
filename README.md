@@ -1,30 +1,36 @@
-# 🐍 Snake Water Gun Game
+#  Kaun Banega Crorepati (KBC) Quiz Game
 
-A simple command-line game built using Python where you play against the computer.
-
----
-
-## 🎮 How to Play
-
-* Enter:
-
-  * `s` → Snake 🐍
-  * `w` → Water 💧
-  * `g` → Gun 🔫
-
-* Rules:
-
-  * Snake drinks water → Snake wins
-  * Water drowns gun → Water wins
-  * Gun kills snake → Gun wins
+A Python-based console quiz game inspired by *Kaun Banega Crorepati*, where players answer multiple-choice questions and win virtual money.
 
 ---
 
-##  Run the Game
+##  Features
+
+*  Multiple-choice quiz questions
+*  Money ladder progression system
+*  Lifelines:
+
+  * 50-50
+  * Audience Poll
+  * Phone a Friend
+* ❌ Game over on wrong answer
+* 🚪 Option to quit anytime
+
+---
+
+## ▶ How to Run
 
 ```bash
 python game.py
 ```
+
+---
+
+##  How to Play
+
+* Choose the correct option: `A / B / C / D`
+* Type `L` to use lifelines
+* Type `Q` to quit the game
 
 ---
 
@@ -35,10 +41,17 @@ python game.py
 
 ---
 
-##  Features
+##  Project Structure
 
-* Random computer choice
-* User input validation
-* Instant result display
+│── game.py
+│── README.md
 
+---
+
+##  Game Logic
+
+* Questions are shuffled randomly
+* Correct answers increase prize money
+* Lifelines help players answer difficult questions
+* Game ends on wrong answer
 
